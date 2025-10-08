@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple DOM Manipulation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        p {
+            color: blue;
+            font-size: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: lightgray;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p id="myText">Hello! Click the button below 👇</p>
+
+    <button onclick="changeText()">Click Me!</button>
+
+    <script>
+        function changeText() {
+            // Get the paragraph by its ID
+            const textElement = document.getElementById("myText");
+
+            // Change the text content
+            textElement.textContent = "You clicked the button! 🎉";
+
+            // Change the text color
+            textElement.style.color = "red";
+        }
+    </script>
+
+</body>
+
+</html>
